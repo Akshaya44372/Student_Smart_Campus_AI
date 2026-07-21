@@ -1,4 +1,4 @@
-# Live Demo : https://student-smart-campus-ai.onrender.com/
+# Live Demo : https://student-smart-campus-ai-1.onrender.com/
 
 # 🎓 Student Smart Campus AI
 

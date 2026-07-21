@@ -1,3 +1,5 @@
+# Live Demo : https://student-smart-campus-ai.onrender.com/
+
 # 🎓 Student Smart Campus AI
 
 An enterprise-grade, full-stack **Smart Campus Management System** built with **Python 3.12**, **Streamlit**, **Plotly**, custom **Glassmorphism CSS**, and an atomic, self-healing **JSON database**.

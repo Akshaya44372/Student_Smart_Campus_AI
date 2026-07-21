@@ -1,0 +1,38 @@
+[
+    {
+        "id": "NOT-101",
+        "title": "On-Campus Placement Drive by Tech Global Corp",
+        "description": "Eligibility: 4th year CSE & ECE students with CGPA > 3.5. Mandatory pre-placement talk at Main Auditorium at 10 AM.",
+        "category": "Placement",
+        "expiry_date": "2026-08-15",
+        "pdf_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "created_by": "admin"
+    },
+    {
+        "id": "NOT-102",
+        "title": "Semester Registration & Fee Payment Deadline",
+        "description": "Last date to complete fee payment and register courses for the upcoming term is August 5, 2026.",
+        "category": "Academic",
+        "expiry_date": "2026-08-05",
+        "pdf_url": "",
+        "created_by": "admin"
+    },
+    {
+        "id": "NOT-103",
+        "title": "Campus Holiday Notice: Independence Day",
+        "description": "The campus administrative offices and academic departments will remain closed on August 15, 2026.",
+        "category": "Holiday",
+        "expiry_date": "2026-08-16",
+        "pdf_url": "",
+        "created_by": "staff"
+    },
+    {
+        "id": "NOT-104",
+        "title": "Supplementary Examination Guidelines",
+        "description": "Detailed syllabus and admit card collection procedures for supplementary exams.",
+        "category": "Exam",
+        "expiry_date": "2026-07-30",
+        "pdf_url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "created_by": "admin"
+    }
+]

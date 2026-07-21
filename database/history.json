@@ -1,0 +1,23 @@
+[
+    {
+        "id": "ACT-1001",
+        "timestamp": "2026-07-21 09:15:00",
+        "user": "admin",
+        "activity": "User Login",
+        "details": "Administrator logged into the Smart Campus dashboard"
+    },
+    {
+        "id": "ACT-1002",
+        "timestamp": "2026-07-21 09:20:12",
+        "user": "admin",
+        "activity": "Notice Created",
+        "details": "Created notice: On-Campus Placement Drive by Tech Global Corp"
+    },
+    {
+        "id": "ACT-1003",
+        "timestamp": "2026-07-21 10:05:44",
+        "user": "staff",
+        "activity": "Student Added",
+        "details": "Added new student record for Alex Johnson (STU-2026-1001)"
+    }
+]

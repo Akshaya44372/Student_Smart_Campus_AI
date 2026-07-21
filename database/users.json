@@ -1,0 +1,22 @@
+[
+    {
+        "id": "USR-101",
+        "full_name": "System Administrator",
+        "username": "admin",
+        "email": "admin@smartcampus.edu",
+        "phone": "+19876543210",
+        "password": "4c3b5bb22b10a26f8615b130eec49e29f3ee5eecfdbb68a48bbdf9c2c62c206b",
+        "role": "Admin",
+        "created_at": "2026-01-01 09:00:00"
+    },
+    {
+        "id": "USR-102",
+        "full_name": "Campus Staff Member",
+        "username": "staff",
+        "email": "staff@smartcampus.edu",
+        "phone": "+19876543211",
+        "password": "d7e9ed281e4b3708a3f81e3bd9a941be2077b960a5d4f3b731f413d707b985ed",
+        "role": "Staff",
+        "created_at": "2026-01-05 10:30:00"
+    }
+]
